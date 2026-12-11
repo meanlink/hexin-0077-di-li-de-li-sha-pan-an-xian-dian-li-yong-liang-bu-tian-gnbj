@@ -23,7 +23,7 @@ async def lifespan(_app):
 
 
 app = FastAPI(
-    title="罩卷 · 彩灯纸罩收卷半径分配", version="1.0.0", lifespan=lifespan,
+    title="堤粒 · 地理沙盘岸线垫粒用量与补填", version="1.0.0", lifespan=lifespan,
     docs_url=None, redoc_url=None,
 )
 app.add_middleware(audit.AuditMiddleware)
